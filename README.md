@@ -4,7 +4,7 @@
 
 > I built this plugin with Gemini to help me review a large project using an LLM. It lets me select multiple files or whole folders and copy their paths and contents to the clipboard with one click.
 ### ✨ Implemented Features
-
+<!-- Plugin description -->
 - Recursive copy: **Right-click** folders to copy every file content inside it to the clipboard (respecting ignore rules).
 - Automatically adds the file path as a comment header like ``// components/sidebar/menu.tsx``
 - Added option in setting to wrap code in **Markdown Blocks**.
@@ -13,10 +13,10 @@
 - Safety limit (10MB) to prevent OS clipboard crashes.
 - Prevents UI freezing on massive directories using background processing.
 - Settings include: Ignore List, Path Style ( `CONTENT_ROOT`, `SOURCE_ROOT`, `ABSOLUTE`), Prepend Text and Comment Style (default `//`)
-
+<!-- Plugin description end -->
 
 ### 🛠 Installation
-1. Download the latest release (`.zip`) from the Releases page.
+1. Download the latest release (`.zip`) from the [Releases](https://github.com/ramshid/copyAll-Plugin-IntelliJ-IDEA/releases) page.
 2. Open your IDE settings: Settings/Preferences > Plugins.
 3. Click the ⚙️ icon > Install Plugin from Disk....
 4. Select the .zip file and restart the IDE.
