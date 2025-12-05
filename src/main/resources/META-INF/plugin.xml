@@ -1,0 +1,39 @@
+<idea-plugin>
+    <id>com.github.ramshid.copyall</id>
+    <name>Copy All with Path</name>
+    <vendor>ramshid</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <resource-bundle>messages.MyBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <applicationConfigurable
+                parentId="tools"
+                instance="com.github.ramshid.copyall.settings.CopyAllConfigurable"
+                id="com.github.ramshid.copyall.settings.CopyAllConfigurable"
+                displayName="Copy All"/>
+
+        <applicationService serviceImplementation="com.github.ramshid.copyall.settings.CopyAllSettingsState"/>
+
+        <notificationGroup id="CopyAll Notification Group"
+                           displayType="BALLOON"
+                           key="copyall.notification.group"/>
+    </extensions>
+
+    <actions>
+        <action id="com.github.ramshid.copyall.actions.CopyAllAction"
+                class="com.github.ramshid.copyall.actions.CopyAllAction"
+                text="Copy All with Path"
+                description="Copies selected file contents with their file paths to clipboard">
+
+            <add-to-group group-id="EditorTabPopupMenu" anchor="after" relative-to-action="CopyReference"/>
+
+            <add-to-group group-id="EditorPopupMenu2" anchor="after" relative-to-action="CopyReference"/>
+
+            <add-to-group group-id="CutCopyPasteGroup" anchor="after" relative-to-action="CopyReference"/>
+
+            <keyboard-shortcut keymap="$default" first-keystroke="shift alt C"/>
+        </action>
+    </actions>
+</idea-plugin>
